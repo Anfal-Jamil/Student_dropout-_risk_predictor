@@ -1,0 +1,24 @@
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+
+# Large or generated data (uncomment if you don't want raw data in the repo)
+# *.csv
+
+# Editor/IDE
+.vscode/
+.idea/
